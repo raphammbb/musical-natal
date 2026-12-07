@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>À mesa com Jesus · escolhas do telão</title>
+<style>
+:root{--bg:#160f0a;--card:#221811;--card2:#2b1f16;--line:#3d2b1e;--tx:#f6ebdd;--mut:#b09a83;--or:#e8913a;--ok:#86c06a;--no:#d9573c;--warn:#f0c04a}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.5 -apple-system,BlinkMacSystemFont,Inter,"Segoe UI",Roboto,sans-serif}
+button{font:inherit;cursor:pointer;color:inherit}
+.wrap{max-width:720px;margin:0 auto;padding:0 14px 140px}
+header{position:sticky;top:0;z-index:10;background:#120c08f0;backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding:10px 14px calc(10px)}
+header .in{max-width:720px;margin:0 auto}
+.prog{display:flex;justify-content:space-between;font-size:14px;color:var(--mut);margin-bottom:6px}
+.prog b{color:var(--tx)}
+.trilho{height:7px;background:var(--line);border-radius:9px;overflow:hidden}.enche{height:100%;width:0;background:var(--ok);transition:width .3s}
+.filtro{margin-top:8px;display:flex;gap:6px}
+.filtro button{flex:1;background:var(--card);border:1px solid var(--line);border-radius:99px;padding:6px 8px;font-size:13px}
+.filtro button.on{background:var(--tx);color:var(--bg);border-color:var(--tx);font-weight:600}
+.capa{padding:28px 4px 8px}
+.capa h1{font-size:30px;line-height:1.1;margin:0 0 6px;letter-spacing:-.02em}
+.capa p{color:var(--mut);margin:0 0 16px}
+.passos{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px;margin-bottom:10px}
+.passos h2{font-size:15px;margin:0 0 10px;color:var(--or);text-transform:uppercase;letter-spacing:.06em}
+.passos ol{margin:0;padding-left:20px}.passos li{margin:6px 0}
+.legenda{display:flex;flex-wrap:wrap;gap:8px;font-size:13px;color:var(--mut);margin:14px 0 4px}
+.tag{display:inline-flex;align-items:center;gap:5px;border-radius:99px;padding:2px 10px;font-size:12px;font-weight:600}
+.t-sug{background:#86c06a22;color:var(--ok)}.t-falta{background:#f0c04a22;color:var(--warn)}
+.mom{background:var(--card);border:1px solid var(--line);border-radius:18px;margin:16px 0;overflow:hidden;scroll-margin-top:120px}
+.mom.pend{border-color:#f0c04a88}
+.mh{padding:14px 16px 10px;border-bottom:1px solid var(--line)}
+.num{font-size:13px;color:var(--mut);display:flex;justify-content:space-between;gap:8px}
+.tipo{font-weight:700;letter-spacing:.05em;text-transform:uppercase;font-size:12px;color:var(--or)}
+.mh h3{font-size:21px;line-height:1.2;margin:4px 0 6px}
+.linha{font-size:14px;color:var(--mut);margin:3px 0}.linha b{color:var(--tx);font-weight:600}
+.item{padding:12px 16px 16px;border-top:1px solid var(--line)}.item:first-of-type{border-top:0}
+.trecho{font-size:14px;margin:0 0 8px}.trecho span{color:var(--mut)}
+.aviso{background:#f0c04a1a;border-left:3px solid var(--warn);padding:8px 10px;border-radius:6px;font-size:14px;margin:0 0 10px}
+.ops{display:grid;gap:10px}
+.op{position:relative;border:3px solid transparent;border-radius:12px;overflow:hidden;background:#000;padding:0;display:block;width:100%;text-align:left}
+.op img,.op video{display:block;width:100%;aspect-ratio:8/3;object-fit:cover;background:#000}
+.op .lab{position:absolute;left:8px;top:8px;background:#000c;padding:2px 10px;border-radius:99px;font-weight:700;font-size:14px}
+.op .sel{position:absolute;right:8px;top:8px;background:var(--ok);color:#10200a;font-weight:800;border-radius:99px;padding:2px 10px;font-size:13px;display:none}
+.op .rs{position:absolute;left:8px;bottom:8px;background:#000c;color:var(--ok);padding:1px 9px;border-radius:99px;font-size:12px;font-weight:600}
+.op.on{border-color:var(--ok)}.op.on .sel{display:block}
+.vbox{border:3px solid transparent;border-radius:12px;overflow:hidden;background:#000}
+.vbox.on{border-color:var(--ok)}
+.vbox video{display:block;width:100%;aspect-ratio:8/3;background:#000}
+.vbox .vlab{display:flex;justify-content:space-between;align-items:center;padding:6px 10px;font-size:14px;background:var(--card2)}
+.acoes{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
+.btn{flex:1;min-width:120px;border:1px solid var(--line);background:var(--card2);border-radius:12px;padding:11px 10px;font-weight:600;font-size:15px}
+.btn.ok.on{background:var(--ok);color:#10200a;border-color:var(--ok)}
+.btn.no.on{background:var(--no);color:#fff;border-color:var(--no)}
+.coment{margin-top:8px}
+.coment textarea{width:100%;min-height:60px;background:var(--bg);color:var(--tx);border:1px solid var(--line);border-radius:10px;padding:8px 10px;font:inherit;font-size:15px}
+.link{background:none;border:0;color:var(--mut);text-decoration:underline;padding:4px 0;font-size:14px}
+.estado{font-size:13px;margin-top:8px;color:var(--mut)}.estado b{color:var(--ok)}.estado b.x{color:var(--no)}.estado b.f{color:var(--warn)}
+.fim{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;margin-top:22px}
+.fim h2{margin:0 0 6px;font-size:22px}
+.fim textarea{width:100%;min-height:90px;background:var(--bg);color:var(--tx);border:1px solid var(--line);border-radius:10px;padding:8px 10px;font:inherit}
+.enviar{position:fixed;left:0;right:0;bottom:0;z-index:10;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:#120c08f2;border-top:1px solid var(--line)}
+.enviar .in{max-width:720px;margin:0 auto;display:flex;gap:8px}
+.zap{flex:1;background:#25a35a;color:#fff;border:0;border-radius:14px;padding:14px;font-weight:700;font-size:16px}
+.cop{background:var(--card2);border:1px solid var(--line);border-radius:14px;padding:14px;font-size:14px}
+.toast{position:fixed;left:50%;bottom:90px;transform:translateX(-50%);background:var(--tx);color:var(--bg);padding:8px 16px;border-radius:99px;font-weight:600;opacity:0;transition:.3s;pointer-events:none;z-index:20}
+.toast.v{opacity:1}
+.escondido{display:none}
+</style></head><body>
+<header><div class="in">
+ <div class="prog"><span id="ptxt"></span><span id="pfalta"></span></div>
+ <div class="trilho"><div class="enche" id="enche"></div></div>
+ <div class="filtro"><button class="on" data-f="tudo">Ver tudo na ordem</button><button data-f="falta">Só o que falta</button></div>
+</div></header>
+<div class="wrap">
+ <section class="capa">
+  <h1>À mesa com Jesus<br>escolhas do telão</h1>
+  <p>Musical de Natal 2026 · tudo o que vai aparecer no telão, na ordem do culto.</p>
+  <div class="passos"><h2>Como usar (uns 15 minutos)</h2><ol>
+   <li>Role a página de cima para baixo. Cada cartão é <b>um momento do musical</b>, na ordem em que acontece.</li>
+   <li>Onde houver duas imagens (<b>A</b> e <b>B</b>), <b>toque na que você prefere</b>. Ela fica com a borda verde.</li>
+   <li>As peças com <span class="tag t-sug">Sugestão do Rapha</span> já vêm marcadas. Se concordar, não precisa fazer nada. Se não gostar de nenhuma das duas, toque em <b>Não usar</b> e, se quiser, deixe um comentário.</li>
+   <li>As marcadas com <span class="tag t-falta">Falta escolher</span> precisam de você.</li>
+   <li>No fim, toque em <b>Enviar para o Rapha</b>. O WhatsApp abre com tudo escrito: é só mandar.</li>
+  </ol><p style="margin:10px 0 0;color:var(--mut);font-size:14px">As imagens já aparecem cortadas no formato do telão (bem largo). Suas escolhas ficam guardadas neste celular: dá para parar e continuar depois.</p></div>
+ </section>
+ <main id="lista"></main>
+ <section class="fim"><h2>Tudo certo?</h2>
+  <p style="color:var(--mut);margin:0 0 10px">Se quiser, deixe um recado geral para o Rapha:</p>
+  <textarea id="geral" placeholder="Ex.: achei tudo lindo; só troquem o vídeo da chegada da tia…"></textarea>
+ </section>
+</div>
+<div class="enviar"><div class="in"><button class="zap" id="zap">Enviar para o Rapha pelo WhatsApp</button><button class="cop" id="cop">Copiar</button></div></div>
+<div class="toast" id="toast"></div>
+<script>
+const M = [{"tipo": "blackout", "rotulo": "Vídeo de transição", "titulo": "Abertura · antes de O Pequeno Baterista", "quando": "Início, antes de O Pequeno Baterista", "como": "Vídeo com música (cerca de 30 s) que passa no telão enquanto o palco fica no escuro para a troca de cena.", "itens": [{"cod": "V01", "trecho": "", "ops": [{"k": "AB", "lab": "", "vid": "midia/vid/V01_completo_AB"}], "sug": "AB", "aviso": "Este vídeo dura uns 20 segundos. A música continua por mais ~10 s com a tela preta."}], "n": 1, "antes": "início do musical"}, {"tipo": "musica", "rotulo": "Música", "titulo": "O Pequeno Baterista", "quando": "", "como": "Uma imagem fixa no telão durante a música inteira.", "itens": [{"cod": "M01", "trecho": "", "ops": [{"k": "v1", "lab": "A", "img": "midia/img/M01_v1.jpg"}, {"k": "v2", "lab": "B", "img": "midia/img/M01_v2.jpg"}], "sug": "v2", "aviso": ""}], "n": 2, "antes": "Vídeo de transição \"Abertura · antes de O Pequeno Baterista\""}, {"tipo": "blackout", "rotulo": "Vídeo de transição", "titulo": "Antes da cena de abertura", "quando": "Depois de O Pequeno Baterista, antes da cena de abertura", "como": "Vídeo com música (cerca de 30 s) que passa no telão enquanto o palco fica no escuro para a troca de cena.", "itens": [{"cod": "V02", "trecho": "", "ops": [{"k": "AB", "lab": "", "vid": "midia/vid/V02_completo_AB"}], "sug": "AB", "aviso": "Este vídeo dura uns 20 segundos. A música continua por mais ~10 s com a tela preta."}], "n": 3, "antes": "Música \"O Pequeno Baterista\""}, {"tipo": "fala", "rotulo": "Fala", "titulo": "Cena de abertura", "quando": "Cena de abertura: \"noite especial\", família na mesa, convite para adorar", "como": "Imagem fixa no telão enquanto os atores falam.", "itens": [{"cod": "F01", "trecho": "", "ops": [{"k": "v1", "lab": "A", "img": "midia/img/F01_v1.jpg"}, {"k": "v2", "lab": "B", "img": "midia/img/F01_v2.jpg"}], "sug": null, "aviso": ""}], "n": 4, "antes": "Vídeo de transição \"Antes da cena de abertura\""}, {"tipo": "musica", "rotulo": "Música", "titulo": "Tempo de Festa", "quando": "", "como": "Uma imagem fixa no telão durante a música inteira.", "itens": [{"cod": "M02", "trecho": "", "ops": [{"k": "v1", "lab": "A", "img": "midia/img/M02_v1.jpg"}, {"k": "v2", "lab": "B", "img": "midia/img/M02_v2.jpg"}], "sug": null, "aviso": "A opção A pode ter uma árvore de Natal ao fundo (as luzes do lado direito). Confira antes de escolher."}], "n": 5, "antes": "Fala \"Cena de abertura\""}, {"tipo": "blackout", "rotulo": "Vídeo de transição", "titulo": "Depois de Tempo de Festa", "quando": "Depois de Tempo de Festa", "como": "Vídeo com música (cerca de 30 s) que passa no telão enquanto o palco fica no escuro para a troca de cena. Os dois vídeos começam iguais e mudam só no final: escolha o final.", "itens": [{"cod": "V03", "trecho": "", "ops": [{"k": "C-v1", "lab": "Final 1", "vid": "midia/vid/V03_completo_C-v1"}, {"k": "C-v2", "lab": "Final 2", "vid": "midia/vid/V03_completo_C-v2"}], "sug": null, "aviso": "Este vídeo mostra galhos de pinheiro com bolas e presentes. Pode lembrar árvore de Natal."}], "n": 6, "antes": "Música \"Tempo de Festa\""}, {"tipo": "musica", "rotulo": "Música", "titulo": "Brilha tua luz", "quando": "", "como": "8 imagens que vão trocando ao longo da música, uma para cada trecho da letra.", "itens": [{"cod": "B01", "trecho": "Abertura: toda a criação celebra o nascimento do Filho do Homem", "ops": [{"k": "v1", "lab": "A", "img": "midia/img/B01_v1.jpg"}, {"k": "v2", "lab": "B", "img": "midia/img/B01_v2.jpg"}], "sug": "v2", "aviso": ""}, {"cod": "B02", "trecho": "Céus e terra juntos em louvor e adoração", "ops": [{"k": "v1", "lab": "A", "img": "midia/img/B02_v1.jpg"}, {"k": "v2", "lab": "B", "img": "midia/img/B02_v2.jpg"}], "sug": null, "aviso": ""}, {"cod": "B03", "trecho": "Anjos e homens celebram a vida, aleluia", "ops": [{"k": "v1", "lab": "A", "img": "midia/img/B03_v1.jpg"}, {"k": "v2", "lab": "B", "img": "midia/img/B03_v2.jpg"}], "sug": "v2", "aviso": ""}, {"cod": "B04", "trecho": "Aquele que vive e reina para sempre, aleluia", "ops": [{"k": "v1", "lab": "A", "img": "midia/img/B04_v1.jpg"}, {"k": "v2", "lab": "B", "img": "midia/img/B04_v2.jpg"}], "sug": null, "aviso": ""}, {"cod": "B05", "trecho": "Refrão, 1ª parte: a luz que brilha e dissipa as trevas", "ops": [{"k": "v1", "lab": "A", "img": "midia/img/B05_v1.jpg"}, {"k": "v2", "lab": "B", "img": "midia/img/B05_v2.jpg"}], "sug": "v1", "aviso": ""}, {"cod": "B06", "trecho": "Refrão, 2ª parte: a escuridão colocada por terra", "ops": [{"k": "v1", "lab": "A", "img": "midia/img/B06_v1.jpg"}, {"k": "v2", "lab": "B", "img": "midia/img/B06_v2.jpg"}], "sug": "v2", "aviso": ""}, {"cod": "B07", "trecho": "Adoração a Jesus, Cordeiro Santo", "ops": [{"k": "v1", "lab": "A", "img": "midia/img/B07_v1.jpg"}, {"k": "v2", "lab": "B", "img": "midia/img/B07_v2.jpg"}], "sug": "v1", "aviso": ""}, {"cod": "B08", "trecho": "Pedido final: que Ele venha viver em nós", "ops": [{"k": "v1", "lab": "A", "img": "midia/img/B08_v1.jpg"}, {"k": "v2", "lab": "B", "img": "midia/img/B08_v2.jpg"}], "sug": "v2", "aviso": ""}], "n": 7, "antes": "Vídeo de transição \"Depois de Tempo de Festa\""}, {"tipo": "blackout", "rotulo": "Vídeo de transição", "titulo": "Depois de Brilha tua luz", "quando": "Depois de Brilha tua luz, falas sobre a promessa", "como": "Vídeo com música (cerca de 30 s) que passa no telão enquanto o palco fica no escuro para a troca de cena. Os dois vídeos começam iguais e mudam só no final: escolha o final.", "itens": [{"cod": "V05", "trecho": "", "ops": [{"k": "C-v1", "lab": "Final 1", "vid": "midia/vid/V05_completo_C-v1"}, {"k": "C-v2", "lab": "Final 2", "vid": "midia/vid/V05_completo_C-v2"}], "sug": null, "aviso": ""}], "n": 8, "antes": "Música \"Brilha tua luz\""}, {"tipo": "fala", "rotulo": "Fala", "titulo": "A promessa", "quando": "Pai: o povo aguardou a promessa, o céu parecia em silêncio", "como": "Imagem fixa no telão enquanto os atores falam.", "itens": [{"cod": "F02", "trecho": "", "ops": [{"k": "v1", "lab": "A", "img": "midia/img/F02_v1.jpg"}, {"k": "v2", "lab": "B", "img": "midia/img/F02_v2.jpg"}], "sug": "v2", "aviso": ""}], "n": 9, "antes": "Vídeo de transição \"Depois de Brilha tua luz\""}, {"tipo": "fala", "rotulo": "Fala", "titulo": "A plenitude do tempo", "quando": "Filho e pai: a plenitude do tempo, o Salvador chegou", "como": "Imagem fixa no telão enquanto os atores falam.", "itens": [{"cod": "F03", "trecho": "", "ops": [{"k": "v1", "lab": "A", "img": "midia/img/F03_v1.jpg"}, {"k": "v2", "lab": "B", "img": "midia/img/F03_v2.jpg"}], "sug": "v2", "aviso": ""}], "n": 10, "antes": "Fala \"A promessa\""}, {"tipo": "versiculo", "rotulo": "Versículo", "titulo": "Gálatas 4:4", "quando": "Logo depois da fala \"A plenitude do tempo\"", "como": "Cartão com o versículo, mostrado logo depois da fala.", "itens": [{"cod": "VERS1", "trecho": "", "ops": [{"k": "ok", "lab": "", "img": "midia/img/versiculo_1_galatas.jpg"}], "sug": "ok", "aviso": ""}], "n": 11, "antes": "Fala \"A plenitude do tempo\""}, {"tipo": "musica", "rotulo": "Música", "titulo": "Glorioso", "quando": "", "como": "8 imagens que vão trocando ao longo da música, uma para cada trecho da letra.", "itens": [{"cod": "G01", "trecho": "Primeira estrofe, início: o céu em silêncio e reverença diante do trono vazio e do Rei que nasce", "ops": [{"k": "v1", "lab": "A", "img": "midia/img/G01_v1.jpg"}, {"k": "v2", "lab": "B", "img": "midia/img/G01_v2.jpg"}], "sug": "v2", "aviso": ""}, {"cod": "G02", "trecho": "Primeira estrofe, fim: o mistério do amor do Criador, o Rei entre os homens", "ops": [{"k": "v1", "lab": "A", "img": "midia/img/G02_v1.jpg"}, {"k": "v2", "lab": "B", "img": "midia/img/G02_v2.jpg"}], "sug": "v2", "aviso": ""}, {"cod": "G03", "trecho": "Segunda estrofe, início: a graça inexplicável, o menino na manjedoura", "ops": [{"k": "v1", "lab": "A", "img": "midia/img/G03_v1.jpg"}, {"k": "v2", "lab": "B", "img": "midia/img/G03_v2.jpg"}], "sug": null, "aviso": ""}, {"cod": "G04", "trecho": "Segunda estrofe, fim: deixou a glória e a coroa para nascer entre nós", "ops": [{"k": "v1", "lab": "A", "img": "midia/img/G04_v1.jpg"}, {"k": "v2", "lab": "B", "img": "midia/img/G04_v2.jpg"}], "sug": "v1", "aviso": ""}, {"cod": "G05", "trecho": "Primeiro aleluia", "ops": [{"k": "v1", "lab": "A", "img": "midia/img/G05_v1.jpg"}, {"k": "v2", "lab": "B", "img": "midia/img/G05_v2.jpg"}], "sug": "v2", "aviso": ""}, {"cod": "G06", "trecho": "Refrão: o Rei da glória e da paz, os anjos cantando sobre Belém", "ops": [{"k": "v1", "lab": "A", "img": "midia/img/G06_v1.jpg"}, {"k": "v2", "lab": "B", "img": "midia/img/G06_v2.jpg"}], "sug": null, "aviso": ""}, {"cod": "G07", "trecho": "Chamado para ajoelhar: nasceu o Rei dos reis e o Redentor", "ops": [{"k": "v1", "lab": "A", "img": "midia/img/G07_v1.jpg"}, {"k": "v2", "lab": "B", "img": "midia/img/G07_v2.jpg"}], "sug": "v1", "aviso": ""}, {"cod": "G08", "trecho": "Final: refrão repetido e aleluias", "ops": [{"k": "v1", "lab": "A", "img": "midia/img/G08_v1.jpg"}, {"k": "v2", "lab": "B", "img": "midia/img/G08_v2.jpg"}], "sug": "v1", "aviso": ""}], "n": 12, "antes": "Versículo \"Gálatas 4:4\""}, {"tipo": "musica", "rotulo": "Música", "titulo": "Medley de Natal", "quando": "", "como": "Uma imagem fixa no telão durante a música inteira.", "itens": [{"cod": "M03", "trecho": "", "ops": [{"k": "v1", "lab": "A", "img": "midia/img/M03_v1.jpg"}, {"k": "v2", "lab": "B", "img": "midia/img/M03_v2.jpg"}], "sug": "v1", "aviso": ""}], "n": 13, "antes": "Música \"Glorioso\""}, {"tipo": "blackout", "rotulo": "Vídeo de transição", "titulo": "Chegada da tia", "quando": "Depois do Medley, chegada da tia", "como": "Vídeo com música (cerca de 30 s) que passa no telão enquanto o palco fica no escuro para a troca de cena.", "itens": [{"cod": "V06", "trecho": "", "ops": [{"k": "AB", "lab": "", "vid": "midia/vid/V06_completo_AB"}], "sug": "AB", "aviso": "Este vídeo dura uns 20 segundos. A música continua por mais ~10 s com a tela preta."}], "n": 14, "antes": "Música \"Medley de Natal\""}, {"tipo": "fala", "rotulo": "Fala", "titulo": "Maria, serva do Senhor", "quando": "Tia e mãe: Maria escolhida pela graça, \"serva do Senhor\"", "como": "Imagem fixa no telão enquanto os atores falam.", "itens": [{"cod": "F04", "trecho": "", "ops": [{"k": "v1", "lab": "A", "img": "midia/img/F04_v1.jpg"}, {"k": "v2", "lab": "B", "img": "midia/img/F04_v2.jpg"}], "sug": "v1", "aviso": ""}], "n": 15, "antes": "Vídeo de transição \"Chegada da tia\""}, {"tipo": "versiculo", "rotulo": "Versículo", "titulo": "Lucas 1:38", "quando": "Logo depois da fala \"Maria, serva do Senhor\"", "como": "Cartão com o versículo, mostrado logo depois da fala.", "itens": [{"cod": "VERS2", "trecho": "", "ops": [{"k": "ok", "lab": "", "img": "midia/img/versiculo_2_lucas1.jpg"}], "sug": "ok", "aviso": ""}], "n": 16, "antes": "Fala \"Maria, serva do Senhor\""}, {"tipo": "musica", "rotulo": "Música", "titulo": "Incomparáveis", "quando": "", "como": "Uma imagem fixa no telão durante a música inteira.", "itens": [{"cod": "M04", "trecho": "", "ops": [{"k": "v1", "lab": "A", "img": "midia/img/M04_v1.jpg"}, {"k": "v2", "lab": "B", "img": "midia/img/M04_v2.jpg"}], "sug": null, "aviso": ""}], "n": 17, "antes": "Versículo \"Lucas 1:38\""}, {"tipo": "blackout", "rotulo": "Vídeo de transição", "titulo": "A filha confusa", "quando": "Depois de Incomparáveis, filha confusa", "como": "Vídeo com música (cerca de 30 s) que passa no telão enquanto o palco fica no escuro para a troca de cena.", "itens": [{"cod": "V07", "trecho": "", "ops": [{"k": "AB", "lab": "", "vid": "midia/vid/V07_completo_AB"}], "sug": "AB", "aviso": "Este vídeo dura uns 20 segundos. A música continua por mais ~10 s com a tela preta."}], "n": 18, "antes": "Música \"Incomparáveis\""}, {"tipo": "fala", "rotulo": "Fala", "titulo": "Nasceu numa manjedoura", "quando": "Filho: o Filho de Deus nasceu como bebê, numa manjedoura", "como": "Imagem fixa no telão enquanto os atores falam.", "itens": [{"cod": "F05", "trecho": "", "ops": [{"k": "v1", "lab": "A", "img": "midia/img/F05_v1.jpg"}, {"k": "v2", "lab": "B", "img": "midia/img/F05_v2.jpg"}], "sug": "v2", "aviso": ""}], "n": 19, "antes": "Vídeo de transição \"A filha confusa\""}, {"tipo": "fala", "rotulo": "Fala", "titulo": "Anjos e pastores", "quando": "Filho: anjos anunciaram, pastores correram para adorar", "como": "Imagem fixa no telão enquanto os atores falam.", "itens": [{"cod": "F06", "trecho": "", "ops": [{"k": "v1", "lab": "A", "img": "midia/img/F06_v1.jpg"}, {"k": "v2", "lab": "B", "img": "midia/img/F06_v2.jpg"}], "sug": "v2", "aviso": ""}], "n": 20, "antes": "Fala \"Nasceu numa manjedoura\""}, {"tipo": "versiculo", "rotulo": "Versículo", "titulo": "Lucas 2:11", "quando": "Logo depois da fala \"Anjos e pastores\"", "como": "Cartão com o versículo, mostrado logo depois da fala.", "itens": [{"cod": "VERS3", "trecho": "", "ops": [{"k": "ok", "lab": "", "img": "midia/img/versiculo_3_lucas2.jpg"}], "sug": "ok", "aviso": ""}], "n": 21, "antes": "Fala \"Anjos e pastores\""}, {"tipo": "blackout", "rotulo": "Vídeo de transição", "titulo": "Entrada das crianças", "quando": "Depois da fala de Lucas 2:11, entrada das crianças", "como": "Vídeo com música (cerca de 30 s) que passa no telão enquanto o palco fica no escuro para a troca de cena. Os dois vídeos começam iguais e mudam só no final: escolha o final.", "itens": [{"cod": "V08", "trecho": "", "ops": [{"k": "C-v1", "lab": "Final 1", "vid": "midia/vid/V08_completo_C-v1"}, {"k": "C-v2", "lab": "Final 2", "vid": "midia/vid/V08_completo_C-v2"}], "sug": null, "aviso": ""}], "n": 22, "antes": "Versículo \"Lucas 2:11\""}, {"tipo": "musica", "rotulo": "Música", "titulo": "É tempo de comemorar", "quando": "", "como": "Uma imagem fixa no telão durante a música inteira.", "itens": [{"cod": "M05", "trecho": "", "ops": [{"k": "v1", "lab": "A", "img": "midia/img/M05_v1.jpg"}, {"k": "v2", "lab": "B", "img": "midia/img/M05_v2.jpg"}], "sug": "v2", "aviso": ""}], "n": 23, "antes": "Vídeo de transição \"Entrada das crianças\""}, {"tipo": "blackout", "rotulo": "Vídeo de transição", "titulo": "Antes de João 1:1", "quando": "Depois de É tempo de comemorar, antes de João 1:1", "como": "Vídeo com música (cerca de 30 s) que passa no telão enquanto o palco fica no escuro para a troca de cena. Os dois vídeos começam iguais e mudam só no final: escolha o final.", "itens": [{"cod": "V09", "trecho": "", "ops": [{"k": "C-v1", "lab": "Final 1", "vid": "midia/vid/V09_completo_C-v1"}, {"k": "C-v2", "lab": "Final 2", "vid": "midia/vid/V09_completo_C-v2"}], "sug": null, "aviso": ""}], "n": 24, "antes": "Música \"É tempo de comemorar\""}, {"tipo": "fala", "rotulo": "Fala", "titulo": "No princípio era a Palavra", "quando": "Filho: \"no princípio era a Palavra\"", "como": "Imagem fixa no telão enquanto os atores falam.", "itens": [{"cod": "F07", "trecho": "", "ops": [{"k": "v1", "lab": "A", "img": "midia/img/F07_v1.jpg"}, {"k": "v2", "lab": "B", "img": "midia/img/F07_v2.jpg"}], "sug": null, "aviso": ""}], "n": 25, "antes": "Vídeo de transição \"Antes de João 1:1\""}, {"tipo": "versiculo", "rotulo": "Versículo", "titulo": "João 1:1", "quando": "Logo depois da fala \"No princípio era a Palavra\"", "como": "Cartão com o versículo, mostrado logo depois da fala.", "itens": [{"cod": "VERS4", "trecho": "", "ops": [{"k": "ok", "lab": "", "img": "midia/img/versiculo_4_joao1.jpg"}], "sug": "ok", "aviso": ""}], "n": 26, "antes": "Fala \"No princípio era a Palavra\""}, {"tipo": "fala", "rotulo": "Fala", "titulo": "A Palavra habitou entre nós", "quando": "Pai: a Palavra habitou entre nós, cheia de graça e verdade", "como": "Imagem fixa no telão enquanto os atores falam.", "itens": [{"cod": "F08", "trecho": "", "ops": [{"k": "v1", "lab": "A", "img": "midia/img/F08_v1.jpg"}, {"k": "v2", "lab": "B", "img": "midia/img/F08_v2.jpg"}], "sug": "v2", "aviso": ""}], "n": 27, "antes": "Versículo \"João 1:1\""}, {"tipo": "versiculo", "rotulo": "Versículo", "titulo": "João 1:14", "quando": "Logo depois da fala \"A Palavra habitou entre nós\"", "como": "Cartão com o versículo, mostrado logo depois da fala.", "itens": [{"cod": "VERS5", "trecho": "", "ops": [{"k": "ok", "lab": "", "img": "midia/img/versiculo_5_joao14.jpg"}], "sug": "ok", "aviso": ""}], "n": 28, "antes": "Fala \"A Palavra habitou entre nós\""}, {"tipo": "fala", "rotulo": "Fala", "titulo": "A escuridão deu lugar à luz", "quando": "Tia, pai e filha: Jesus revela o Pai, salva, dá vida; a escuridão deu lugar à luz, novo dia", "como": "Imagem fixa no telão enquanto os atores falam.", "itens": [{"cod": "F09", "trecho": "", "ops": [{"k": "v1", "lab": "A", "img": "midia/img/F09_v1.jpg"}, {"k": "v2", "lab": "B", "img": "midia/img/F09_v2.jpg"}], "sug": "v2", "aviso": ""}], "n": 29, "antes": "Versículo \"João 1:14\""}, {"tipo": "musica", "rotulo": "Música", "titulo": "Um novo dia", "quando": "", "como": "8 imagens que vão trocando ao longo da música, uma para cada trecho da letra.", "itens": [{"cod": "N01", "trecho": "Primeira estrofe, início: curado e transformado pela graça, imperfeito e grato", "ops": [{"k": "v1", "lab": "A", "img": "midia/img/N01_v1.jpg"}, {"k": "v2", "lab": "B", "img": "midia/img/N01_v2.jpg"}], "sug": "v2", "aviso": ""}, {"cod": "N02", "trecho": "Primeira estrofe, fim: lutas sem desistir, coragem e vitória", "ops": [{"k": "v1", "lab": "A", "img": "midia/img/N02_v1.jpg"}, {"k": "v2", "lab": "B", "img": "midia/img/N02_v2.jpg"}], "sug": "v2", "aviso": ""}, {"cod": "N03", "trecho": "Primeiro refrão: o novo dia recebido para amar e testemunhar", "ops": [{"k": "v1", "lab": "A", "img": "midia/img/N03_v1.jpg"}, {"k": "v2", "lab": "B", "img": "midia/img/N03_v2.jpg"}], "sug": "v1", "aviso": ""}, {"cod": "N04", "trecho": "Gratidão repetida a Cristo", "ops": [{"k": "v1", "lab": "A", "img": "midia/img/N04_v1.jpg"}, {"k": "v2", "lab": "B", "img": "midia/img/N04_v2.jpg"}], "sug": null, "aviso": ""}, {"cod": "N05", "trecho": "Segunda estrofe, início: a noite sem esperança e a mão que segurou", "ops": [{"k": "v1", "lab": "A", "img": "midia/img/N05_v1.jpg"}, {"k": "v2", "lab": "B", "img": "midia/img/N05_v2.jpg"}], "sug": "v2", "aviso": ""}, {"cod": "N06", "trecho": "Segunda estrofe, fim: no fogo, Deus ao lado, El Shaddai", "ops": [{"k": "v1", "lab": "A", "img": "midia/img/N06_v1.jpg"}, {"k": "v2", "lab": "B", "img": "midia/img/N06_v2.jpg"}], "sug": "v2", "aviso": "O trecho fala de \"fogo\". As duas opções parecem uma lareira de casa, não uma fornalha."}, {"cod": "N07", "trecho": "Segundo refrão e gratidão: novo dia e aleluia", "ops": [{"k": "v1", "lab": "A", "img": "midia/img/N07_v1.jpg"}, {"k": "v2", "lab": "B", "img": "midia/img/N07_v2.jpg"}], "sug": "v1", "aviso": ""}, {"cod": "N08", "trecho": "Final: adoração, \"você é tudo para mim\"", "ops": [{"k": "v1", "lab": "A", "img": "midia/img/N08_v1.jpg"}, {"k": "v2", "lab": "B", "img": "midia/img/N08_v2.jpg"}], "sug": null, "aviso": ""}], "n": 30, "antes": "Fala \"A escuridão deu lugar à luz\""}, {"tipo": "blackout", "rotulo": "Vídeo de transição", "titulo": "Antes da pergunta da mesa", "quando": "Depois de Um novo dia, antes da pergunta da mesa", "como": "Vídeo com música (cerca de 30 s) que passa no telão enquanto o palco fica no escuro para a troca de cena. Os dois vídeos começam iguais e mudam só no final: escolha o final.", "itens": [{"cod": "V10", "trecho": "", "ops": [{"k": "C-v1", "lab": "Final 1", "vid": "midia/vid/V10_completo_C-v1"}, {"k": "C-v2", "lab": "Final 2", "vid": "midia/vid/V10_completo_C-v2"}], "sug": null, "aviso": ""}], "n": 31, "antes": "Música \"Um novo dia\""}, {"tipo": "fala", "rotulo": "Fala", "titulo": "Quem ocupa o centro da sua mesa?", "quando": "Filha: \"quem ocupa o centro da sua mesa hoje?\", palavra do pastor e apelo", "como": "Imagem fixa no telão enquanto os atores falam.", "itens": [{"cod": "F10", "trecho": "", "ops": [{"k": "v1", "lab": "A", "img": "midia/img/F10_v1.jpg"}, {"k": "v2", "lab": "B", "img": "midia/img/F10_v2.jpg"}], "sug": "v1", "aviso": ""}], "n": 32, "antes": "Vídeo de transição \"Antes da pergunta da mesa\""}, {"tipo": "musica", "rotulo": "Música", "titulo": "A Mesa", "quando": "", "como": "Uma imagem fixa no telão durante a música inteira.", "itens": [{"cod": "M06", "trecho": "", "ops": [{"k": "v1", "lab": "A", "img": "midia/img/M06_v1.jpg"}, {"k": "v2", "lab": "B", "img": "midia/img/M06_v2.jpg"}], "sug": "v2", "aviso": ""}], "n": 33, "antes": "Fala \"Quem ocupa o centro da sua mesa?\""}, {"tipo": "musica", "rotulo": "Música", "titulo": "Ó vinde adoremos", "quando": "", "como": "Uma imagem fixa no telão durante a música inteira.", "itens": [{"cod": "M07", "trecho": "", "ops": [{"k": "v1", "lab": "A", "img": "midia/img/M07_v1.jpg"}, {"k": "v2", "lab": "B", "img": "midia/img/M07_v2.jpg"}], "sug": "v1", "aviso": ""}], "n": 34, "antes": "Música \"A Mesa\""}];
+const KEY = "musical-natal-miriam-v1";
+let S = JSON.parse(localStorage.getItem(KEY) || "{}");   // cod -> {k, c}
+S.__geral ||= "";
+const salvar = () => localStorage.setItem(KEY, JSON.stringify(S));
+const itens = M.flatMap(m => m.itens.map(it => ({m, it})));
+const escolha = it => (S[it.cod] && S[it.cod].k) || it.sug || null;
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+let filtro = "tudo";
+
+function htmlItem(m, it) {
+  const k = escolha(it), unico = it.ops.length === 1;
+  let h = `<div class="item" data-cod="${esc(it.cod)}">`;
+  if (it.trecho) h += `<p class="trecho"><span>Trecho:</span> ${esc(it.trecho)}</p>`;
+  if (it.aviso) h += `<div class="aviso">⚠️ ${esc(it.aviso)}</div>`;
+  h += `<div class="ops">`;
+  for (const o of it.ops) {
+    const on = k === o.k || (unico && k === o.k);
+    const rs = it.sug === o.k && !unico ? `<span class="rs">Sugestão do Rapha</span>` : "";
+    if (o.vid) {
+      h += `<div class="vbox ${on ? "on" : ""}" data-k="${o.k}"><video controls playsinline preload="none" poster="${o.vid}.jpg"><source src="${o.vid}.mp4" type="video/mp4"></video>`;
+      if (!unico) h += `<div class="vlab"><b>${o.lab}</b>${it.sug === o.k ? '<span class="tag t-sug">Sugestão do Rapha</span>' : ""}<button class="btn ok ${on ? "on" : ""}" data-k="${o.k}" style="flex:0;min-width:150px">${on ? "✓ Escolhido" : "Escolher " + o.lab}</button></div>`;
+      h += `</div>`;
+    } else if (unico) {
+      h += `<div class="vbox ${k === o.k ? "on" : ""}"><img src="${o.img}" loading="lazy" alt="" style="display:block;width:100%;aspect-ratio:8/3;object-fit:cover"></div>`;
+    } else {
+      h += `<button class="op ${on ? "on" : ""}" data-k="${o.k}"><img src="${o.img}" loading="lazy" alt="Opção ${o.lab}"><span class="lab">${o.lab}</span><span class="sel">✓ Escolhida</span>${rs}</button>`;
+    }
+  }
+  h += `</div><div class="acoes">`;
+  if (unico) h += `<button class="btn ok ${k === it.ops[0].k ? "on" : ""}" data-k="${it.ops[0].k}">✓ Usar</button>`;
+  h += `<button class="btn no ${k === "nao" ? "on" : ""}" data-k="nao">Não usar ${unico ? "" : "nenhuma"}</button></div>`;
+  const c = (S[it.cod] && S[it.cod].c) || "";
+  h += `<div class="coment">${c ? "" : `<button class="link" data-abre>+ deixar um comentário</button>`}<textarea class="${c ? "" : "escondido"}" placeholder="Seu comentário sobre esta peça">${esc(c)}</textarea></div>`;
+  h += `<div class="estado">${estadoTxt(it)}</div></div>`;
+  return h;
+}
+function estadoTxt(it) {
+  const k = escolha(it);
+  if (!k) return `<b class="f">Falta escolher</b>`;
+  if (k === "nao") return `<b class="x">Não usar</b>`;
+  const o = it.ops.find(o => o.k === k);
+  const quem = S[it.cod] && S[it.cod].k ? "sua escolha" : "sugestão do Rapha";
+  return `<b>✓ ${it.ops.length === 1 ? "Vai usar" : "Vai usar: " + o.lab}</b> · ${quem}`;
+}
+function render() {
+  let h = "";
+  for (const m of M) {
+    const pend = m.itens.some(it => !escolha(it));
+    if (filtro === "falta" && !pend) continue;
+    h += `<article class="mom ${pend ? "pend" : ""}" id="m${m.n}">
+      <div class="mh"><div class="num"><span class="tipo">${m.rotulo}</span><span>Momento ${m.n} de ${M.length}</span></div>
+      <h3>${esc(m.titulo)}</h3>
+      <p class="linha"><b>Vem depois de:</b> ${esc(m.antes)}</p>
+      ${m.quando ? `<p class="linha"><b>Quando:</b> ${esc(m.quando)}</p>` : ""}
+      <p class="linha"><b>No telão:</b> ${esc(m.como)}</p></div>`;
+    for (const it of m.itens) h += htmlItem(m, it);
+    h += `</article>`;
+  }
+  if (!h) h = `<div class="passos" style="text-align:center">🎉 Nada faltando! Toque em <b>Enviar para o Rapha</b>.</div>`;
+  document.getElementById("lista").innerHTML = h;
+  progresso();
+}
+function progresso() {
+  const tot = itens.length, falta = itens.filter(x => !escolha(x.it)).length;
+  document.getElementById("ptxt").innerHTML = `<b>${tot - falta}</b> de ${tot} peças definidas`;
+  document.getElementById("pfalta").innerHTML = falta ? `faltam <b style="color:var(--warn)">${falta}</b>` : `<b style="color:var(--ok)">tudo pronto ✓</b>`;
+  document.getElementById("enche").style.width = ((tot - falta) / tot * 100) + "%";
+}
+document.getElementById("lista").addEventListener("click", e => {
+  const item = e.target.closest(".item"); if (!item) return;
+  if (e.target.closest("[data-abre]")) { const t = item.querySelector("textarea"); t.classList.remove("escondido"); e.target.remove(); t.focus(); return; }
+  const b = e.target.closest("[data-k]"); if (!b || e.target.closest("video")) return;
+  const cod = item.dataset.cod, it = itens.find(x => x.it.cod === cod).it;
+  S[cod] = {...(S[cod] || {}), k: b.dataset.k}; salvar();
+  const y = item.getBoundingClientRect().top;
+  item.outerHTML = htmlItem(null, it);
+  const novo = document.querySelector(`.item[data-cod="${CSS.escape(cod)}"]`);
+  window.scrollBy(0, novo.getBoundingClientRect().top - y);
+  novo.closest(".mom").classList.toggle("pend", itens.filter(x => x.m === itens.find(z => z.it.cod === cod).m).some(x => !escolha(x.it)));
+  progresso();
+});
+document.getElementById("lista").addEventListener("input", e => {
+  if (e.target.tagName !== "TEXTAREA") return;
+  const cod = e.target.closest(".item").dataset.cod;
+  S[cod] = {...(S[cod] || {}), c: e.target.value}; salvar();
+});
+const geral = document.getElementById("geral");
+geral.value = S.__geral; geral.addEventListener("input", () => { S.__geral = geral.value; salvar(); });
+document.querySelectorAll(".filtro button").forEach(b => b.onclick = () => {
+  filtro = b.dataset.f; document.querySelectorAll(".filtro button").forEach(x => x.classList.toggle("on", x === b)); render(); scrollTo(0, 0);
+});
+function nome(m, it) { return `${m.n}. ${m.titulo}${it.trecho ? " (" + it.cod + ")" : ""}`; }
+function mensagem() {
+  const L = ["*Musical À mesa com Jesus · escolhas da Miriam*", ""];
+  const troca = [], nao = [], nova = [], falta = [], com = [], cod = [];
+  for (const {m, it} of itens) {
+    const k = escolha(it), meu = S[it.cod] && S[it.cod].k;
+    const lab = k && k !== "nao" ? (it.ops.find(o => o.k === k).lab || "usar") : "";
+    if (!k) falta.push(nome(m, it));
+    else if (k === "nao") nao.push(nome(m, it));
+    else if (!it.sug && meu) nova.push(`${nome(m, it)}: ${lab}`);
+    else if (meu && meu !== it.sug) troca.push(`${nome(m, it)}: ${lab}`);
+    const c = S[it.cod] && S[it.cod].c; if (c && c.trim()) com.push(`${nome(m, it)}: ${c.trim()}`);
+    cod.push(`${it.cod}=${k || "?"}`);
+  }
+  const ok = itens.length - troca.length - nao.length - nova.length - falta.length;
+  L.push(`✅ Mantive a sugestão do Rapha em ${ok} peças.`);
+  if (nova.length) L.push("", "🆕 *Escolhi (estavam em aberto):*", ...nova.map(x => "• " + x));
+  if (troca.length) L.push("", "🔁 *Troquei:*", ...troca.map(x => "• " + x));
+  if (nao.length) L.push("", "⛔ *Não usar:*", ...nao.map(x => "• " + x));
+  if (falta.length) L.push("", "❓ *Ficou sem escolha:*", ...falta.map(x => "• " + x));
+  if (com.length) L.push("", "💬 *Comentários:*", ...com.map(x => "• " + x));
+  if (S.__geral.trim()) L.push("", "📝 *Recado:* " + S.__geral.trim());
+  L.push("", "_código para o Zane:_ " + cod.join(" "));
+  return L.join("\n");
+}
+function toast(t) { const el = document.getElementById("toast"); el.textContent = t; el.classList.add("v"); setTimeout(() => el.classList.remove("v"), 2200); }
+document.getElementById("zap").onclick = () => {
+  const falta = itens.filter(x => !escolha(x.it)).length;
+  if (falta && !confirm(`Ainda faltam ${falta} peças sem escolha. Enviar assim mesmo?`)) { filtro = "falta"; document.querySelector('[data-f="falta"]').click(); return; }
+  location.href = "https://wa.me/?text=" + encodeURIComponent(mensagem());
+};
+document.getElementById("cop").onclick = async () => {
+  try { await navigator.clipboard.writeText(mensagem()); toast("Copiado! Cole no WhatsApp do Rapha."); }
+  catch { prompt("Copie o texto:", mensagem()); }
+};
+render();
+</script></body></html>
